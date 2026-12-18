@@ -1,4 +1,4 @@
-### Infrastructure Engineering | Platform Engineering | Automation
+# Infrastructure Engineering | Platform Engineering | Automation
 
 I build and operate infrastructure with an emphasis on automation, reliability, and reproducibility.
 
@@ -19,6 +19,7 @@ My projects emphasize declarative configuration, automated provisioning, control
 | Storage | Longhorn, LINSTOR, DRBD |
 | Security | HashiCorp Vault, SOPS, Infisical, Kyverno |
 | Observability | Prometheus, Grafana |
+| Application Integration | Python, Model Context Protocol (MCP), REST APIs |
 | Virtualization | Proxmox, Linux |
 
 ## Featured Projects
@@ -40,6 +41,12 @@ Focuses on reusable infrastructure modules, remote state management, encrypted s
 Automated virtual machine image creation using Packer and Proxmox.
 
 Builds reusable Linux templates with automated installation, provisioning, and configuration management.
+
+### [foundry-vtt-mcp](https://github.com/daemonum/foundry-vtt-mcp)
+
+A Python-based Model Context Protocol (MCP) server that connects AI assistants to Foundry Virtual Tabletop through a private REST API relay.
+
+Implements typed MCP tools for interacting with campaign data, including actors, items, scenes, journals, encounters, and compendiums. Features authenticated communication, validated write operations, read-back verification, PostgreSQL-backed workflow checkpoints, and Kubernetes deployment.
 
 ### [platform-dotfiles](https://github.com/daemonum/platform-dotfiles)
 
@@ -63,4 +70,4 @@ Uses GNU Stow and shell tooling to manage workstation configuration and developm
 
 ---
 
-[LinkedIn](https://linkedin.com/in/mlocki1349) 
+[LinkedIn](https://linkedin.com/in/mlocki1349)

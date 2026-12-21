@@ -36,6 +36,12 @@ Infrastructure provisioning and lifecycle automation using Terraform/OpenTofu.
 
 Focuses on reusable infrastructure modules, remote state management, encrypted secrets, CI/CD validation, deployment approvals, and infrastructure drift detection.
 
+### [terraform-azure](https://github.com/daemonum/terraform-azure)
+
+A production-style Azure Kubernetes Service platform built entirely in Terraform, designed for a regulated healthcare environment and deployed through an approval-gated GitHub Actions pipeline.
+
+Focuses on reusable modules, bootstrap as code, Microsoft Entra ID authentication with no stored credentials, private networking, least-privilege access, encrypted approval-gated plans, scheduled drift detection, and post-deployment verification with PowerShell.
+
 ### [packer-proxmox](https://github.com/daemonum/packer-proxmox)
 
 Automated virtual machine image creation using Packer and Proxmox.

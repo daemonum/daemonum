@@ -20,9 +20,9 @@ My projects emphasize declarative configuration, automated provisioning, control
 | Networking | Cilium, MetalLB, Envoy Gateway, DNS |
 | Storage | Longhorn, LINSTOR, DRBD |
 | Security | HashiCorp Vault, SOPS, Infisical, Kyverno |
-| Observability | Prometheus, Grafana |
+| Observability | Prometheus, Grafana, Loki, Alertmanager |
 | Application Integration | Python, Model Context Protocol (MCP), REST APIs |
-| Virtualization | Proxmox, Linux |
+| Virtualization | Azure, Proxmox, Linux |
 
 ## Featured Projects
 

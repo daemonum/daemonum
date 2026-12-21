@@ -42,7 +42,7 @@ Focuses on reusable infrastructure modules, remote state management, encrypted s
 
 A production-style Azure Kubernetes Service platform built entirely in Terraform, designed for a regulated healthcare environment and deployed through an approval-gated GitHub Actions pipeline.
 
-Focuses on reusable modules, bootstrap as code, Microsoft Entra ID authentication with no stored credentials, private networking, least-privilege access, encrypted approval-gated plans, scheduled drift detection, and post-deployment verification with PowerShell.
+Focuses on reusable modules, OIDC sign-in with no stored credentials, private networking, least-privilege access, encrypted approval-gated plans, policy scanning, and post-deployment verification with PowerShell. Deployed, verified and torn down end to end through the pipeline.
 
 ### [packer-proxmox](https://github.com/daemonum/packer-proxmox)
 

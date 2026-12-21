@@ -6,6 +6,8 @@ My work focuses on infrastructure as code, Kubernetes platform engineering, conf
 
 My projects emphasize declarative configuration, automated provisioning, controlled deployments, secure secrets management, and infrastructure that can be consistently rebuilt and maintained.
 
+> **About these repositories:** most of this work began in my private GitLab, where it ran on GitLab CI/CD. I've since migrated it to GitHub and rebuilt the pipelines on GitHub Actions, so the public commit history is shorter than the projects themselves. Earlier versions of the platform ran on RKE2, Longhorn, HashiCorp Vault and Argo CD for a while before I moved to Talos Linux, LINSTOR/DRBD, Infisical and Flux.
+ 
 ## Technical Focus
 
 | Area | Technologies |

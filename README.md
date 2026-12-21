@@ -78,4 +78,4 @@ Uses GNU Stow and shell tooling to manage workstation configuration and developm
 
 ---
 
-[LinkedIn](https://linkedin.com/in/mlocki1349)
+[LinkedIn](https://linkedin.com/in/mlocki)
